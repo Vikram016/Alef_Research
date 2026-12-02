@@ -18,8 +18,8 @@ export const founders: Founder[] = [
     role: `General Coordinator`,
     photo: sameerPhoto,
     bio: [
-      `Sameer started with computer science but he now is a general researcher with interests ranging from generation of energy to organization of society, like those general researchers of old like Hasan Ibn al-Haytham ( known as Alhazen to Europe ), Leonardo da Vinci and Jagadish Chandra Bose.`,
-      `Sameer's LinkedIn profile : https://in.linkedin.com/in/sameer-alef-research`
+      `Sameer started with computer science and progressed by writing a basic, microkernel OS in 2002 and then from December 2017 to January 2023, he was chief designer of a small group which was designing an open-source electronic microprocessor plus its complementing microkernel OS. This project is called Kosmos and is unique in some architectural ways. This project is defunct now but remains documented on the OpenCores website on this page [ opencores.org/projects/taar ].`,
+      `But now Sameer is a general researcher with interests ranging from generation of energy to organization of society, like those general researchers of old like Hasan Ibn al-Haytham ( known as Alhazen to Europe ), Leonardo da Vinci and Jagadish Chandra Bose.`
     ]
   },
   {
