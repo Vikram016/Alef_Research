@@ -40,7 +40,7 @@ export default function HomeHero() {
           can be made to go, whether towards the Sun or beyond Pluto.
         </p>
         <p>
-          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u1F661'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2055'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u1F663'}
+          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u273B'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u273B'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u273B'}
         </p>
         <p>
           Our techno-social systems combine a clean slate approach, re-think energy where electricty is not required, 
@@ -55,10 +55,11 @@ export default function HomeHero() {
           competition, tribalism and personal vehicles.
         </p>
         <p>
-          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u1F661'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2055'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u1F663'}
+          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u273B'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u273B'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u273B'}
         </p>
         <p>
-          By these simplifying ways we move humanity towards Utopia spread across the timeless and infinite kosmos.
+          Our techno-social systems show that beyond what is, is what can be, what should be, 
+          towards a unified human utopia spread across the timeless and infinite kosmos.
         </p>
       </motion.div>
     </section>
