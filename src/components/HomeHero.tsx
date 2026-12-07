@@ -21,7 +21,7 @@ export default function HomeHero() {
       >
         <img
           src={heroImage}
-          alt="Concept art of an outpost on a moon, representing Alef Research's vision for a future beyond Earth"
+          alt="Concept art of the outer structures on Alef Research's hollowed-asteroid cities"
           className="w-full h-auto object-cover"
           loading="eager"
         />
@@ -34,32 +34,43 @@ export default function HomeHero() {
         className="font-semibold italic text-alef-ink text-sm md:text-base leading-relaxed text-left space-y-4"
       >
         <p>
-          We are designing all necessary techno-social systems required to take potentially any human to the kosmos 
-          ( space ) in a harmonious and safe way, and for them to live harmoniously in the kosmos within our 
-          self-sufficient and self-propelled hollowed-asteroid cities called Zarra-C, and travel wherever these asteroid cities
-          can be made to go, whether towards the Sun or beyond Pluto.
+          We are designing all techno-social systems required for humans to reach the kosmos ( space ) and 
+          live and travel in the kosmos, in a simple, natural, intellectual and harmonious way.
         </p>
         <p>
-          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u273B'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u273B'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u273B'}
+          Any human from any Earthen society should be able to get to the kosmos and live in the kosmos 
+          without that human spending a single rupee or be of privileged classes.
         </p>
         <p>
-          Our techno-social systems combine a clean slate approach, re-think energy where electricty is not required, 
-          where all techno systems have simplified engineering, have safety, use biological innovation and bio-mimicry,
-          circular production, timeless design, gentleness, beauty...
+          Towards this we are re-building human techno-social systems using simple ideas... some ideas old, some ours. 
         </p>
         <p>
-          ...and are easily buildable in decentralized way in massive numbers anywhere on Earth and anywhere in the kosmos...
+          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
         </p>
         <p>
-          ...and have natural values including by abolishing feudalism, tax ( including money ), profit, class system,
-          competition, tribalism and personal vehicles.
+          Our radical techno ideas include designing machines none of which need electricity... 
+          like our wearable computer called Dune Buk which is largely driven by sound... 
+          or our airship called Zarra-A for use in ascending and descending worlds... 
+          or our kosmos suit ( space suit ) called Stillsuit which will use biological elements... 
+          or converting suitable asteroids as self-sufficient and self-propelled underground human cities we call as Zarra-C, 
+          which can travel anywhere in the kosmos, whether towards the Sun or beyond Pluto. 
+          Such things.
         </p>
         <p>
-          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u273B'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u273B'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u2012'}{'\u273B'}
+          Our techno systems will be producible with simplified engineering, gentleness, beauty, circular production, 
+          bio-mimicry, biological innovation and decentralized production in massive numbers anywhere on Earth and 
+          anywhere in the kosmos. 
         </p>
         <p>
-          Our techno-social systems show that beyond what is, is what can be, what should be, 
-          towards a unified human utopia spread across the timeless and infinite kosmos.
+          Our radical social systems for the kosmos include the equality-based Worker Cooperative way to socially organize
+          humans in the kosmos and forwarding of other natural values like abolishing feudalism, tax ( including money ),
+          profit, class system, competition, tribalism and personal vehicles.
+        </p>
+        <p>
+          {'\u2002'}{'\u2002'}{'\u2002'}{'\u2002'}{'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
+        </p>
+        <p>
+          We are designing these simple ways towards a unified human utopia spread across the timeless and infinite kosmos.
         </p>
       </motion.div>
     </section>
