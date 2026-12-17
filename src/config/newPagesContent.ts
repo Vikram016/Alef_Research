@@ -191,7 +191,7 @@ const thanks: ChapterSection = {
     {
       type: "point",
       marker: "\u21B3",
-      text: "Thanks to Vikram also for reminding about the scarcity of sand when the sand battery has to be constructed in the billions, a thought which then led to us searching on the internet about other natural means of storing heat which thus led us to the water heat battery. Again an idea we will use in our-designed Mecha mechanical power generator.",
+      text: "Thanks to Vikram also for reminding about the scarcity of sand when the sand battery has to be constructed in the billions, a thought which then led to us searching on the internet about other natural means of storing heat which thus led us to the water heat battery. Again an idea we will use in our-designed Jaz mechanical power generator.",
     },
     {
       type: "point",
@@ -201,7 +201,7 @@ const thanks: ChapterSection = {
     {
       type: "point",
       marker: "(03).",
-      text: "Apoorva JR for presenting to us an Instagram page in 2023 which contained reports on eco-friendly ways of generating electricity and which led to our discovery of the 'sand battery' which is a container of sand which stores heat ( or maybe coolness too ) and which in turn led to us later thinking about the water battery which is a container of water which stores heat. This heat battery we use in our Mecha compact, self-sustaining generator of mechanical power.",
+      text: "Apoorva JR for presenting to us an Instagram page in 2023 which contained reports on eco-friendly ways of generating electricity and which led to our discovery of the 'sand battery' which is a container of sand which stores heat ( or maybe coolness too ) and which in turn led to us later thinking about the water battery which is a container of water which stores heat. This heat battery we use in our Jaz compact, self-sustaining generator of mechanical power.",
     },
     {
       type: "point",
