@@ -21,7 +21,7 @@ export const founders: Founder[] = [
       `Sameer started with computer science and progressed by writing a basic, microkernel OS in 2002 and then from December 2017 to January 2023, he was chief designer of a small group which was designing an open-source electronic microprocessor plus its complementing microkernel OS.`,
       `This processor+OS project is called Kosmos and is unique in some architectural ways. This project is defunct now but remains documented on the OpenCores website on this page [ opencores.org/projects/taar ].`,
       `But now Sameer is a general researcher with interests ranging from generation of energy to organization of society, like those general researchers of old like Hasan Ibn al-Haytham ( known as Alhazen to Europe ), Leonardo da Vinci and Jagadish Chandra Bose.`,
-      `Sameer is a proud college dropout.`
+      `Sameer is a proud college dropout and his techno-social understandings derive much from Socialism.`
     ]
   },
   {

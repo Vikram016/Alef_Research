@@ -36,14 +36,14 @@ export default function HomeHero() {
         <p>
           We are the only company on Earth designing all the techno-social systems 
           to enable any humans from any Earthen society to get to the kosmos ( space ) safely 
-          in mass numbers and live in the kosmos in comfortable, beautiful, democratic, 
-          self-sufficient and self-propelled kosmos-traveling cities, 
+          in mass numbers and live in the kosmos in comfortable, beautiful, pan-human, democratic, 
+          harmonious, self-sufficient and self-propelled kosmos-traveling cities, 
           without these humans, these kosmonauts, ever needing a single rupee.
         </p>
         <p>
           These kosmonauts will be liberated from the traditional thinking from their Earthen past... 
           the Earth which is now full of oppression, feudalism, capitalism, superstitions, class structures, 
-          conflicts, disharmony, anti-natural'ness and divisive tribalisms 
+          conflicts, disharmony, anti-natural'ness, extreme pollution and divisive tribalisms 
           including the invisible, artificial national borders 
           which in reality are not known to the winds, to the plants, to the cats,
           to music, to progressive ideas and cannot be seen from just 400 kilometers up 
@@ -53,8 +53,13 @@ export default function HomeHero() {
           {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
         </p>
         <p>
-          To build towards a pan-human utopia in the kosmos, Alef Research uses simple, radical techno-social ideas... 
+          To build towards a pan-human utopia in the kosmos, 
+          requires social reconstruction and technological reconstruction among humanity.
+          Toward this, Alef Research uses simple, radical techno-social ideas... 
           some ideas old, some ideas of others in the now and some our ideas.
+        </p>
+        <p>
+          In some ways we are creating new sciences.
         </p>
         <p>
           {'\u2015'}{'\u2015'}{'\u2015'}{'\u273B'}{'\u2015'}{'\u2015'}{'\u2015'}
@@ -62,16 +67,16 @@ export default function HomeHero() {
         <p>
           Our radical techno ideas in design include not using electricity to run any machine, 
           like our wearable computer called Dune Buk which is largely driven by sound... 
-          or simple and elegant old ideas like airship method to ascend and descend worlds, 
+          or simple and elegant old ideas like airship method to ascend and descend worlds on, 
           and this airship of ours we call Zarra-A... or using biological elements in our systems 
-          like in our kosmos suit ( space suit ) called Zarli. Many such things.
+          like in our kosmos suit ( space suit ) called Zarra-L. Many such things.
         </p>
         <p>
           Our radical social systems for the kosmos include 
           the equality-based Worker Cooperative way to socially organize
           humans in the kosmos and forwarding of other natural values like
           abolishing feudalism, tax ( including money ), profit, class system,
-          competition, tribalism, personal vehicles and factories.
+          competition, tribalism, personal vehicles and the centralized factory system.
         </p>
       </motion.div>
     </section>
